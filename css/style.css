@@ -1,0 +1,38 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    background-color: #f8fafc;
+}
+.w-90 {
+    width: 90%;
+}
+
+.main-color {
+    color: #8e51ff;
+}
+
+.main-bg-color {
+    background-color: #8e51ff;
+}
+.py-150{
+    padding: 150px 0;
+}
+textarea{
+    resize: none;
+}
+.fg-yellow{
+    color: rgb(255, 208, 0);
+}
+input[type="checkbox"]{
+    width: 20px;
+    height:20px;
+}
+input[type="file"]{
+    display: none;
+}
+.fixed-form {
+    max-height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
